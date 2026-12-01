@@ -4,12 +4,25 @@
         <title>
             Nate Lesnevich
         </title>
-        <meta content="Graduate Student, Washington University in St. Louis" name="description">
+        <meta content="Postdoctoral Fellow, Department of Mathematics, Oklahoma State University" name="description">
         <meta content="nate lesnevich,nathan lesnevich,nlesnevich,lesnevich,math,mathematics" name="keywords">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link href="./style.css" rel="stylesheet" type="text/css">
+        <script src="./site.js" defer></script>
     </head>
 <body>
+    <header class="site-header">
+        <a class="site-name" href="index.html">Nate Lesnevich</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">&#9776;</button>
+        <nav id="site-nav" class="site-nav" aria-label="Main menu">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="Research-Page.html">Research</a></li>
+                <li><a href="Teaching-Page.html">Teaching</a></li>
+                <li><a href="Lesnevich_CV.pdf">CV</a></li>
+            </ul>
+        </nav>
+    </header>
     <div class="img"></div>
     <div class="main_container">
         <div class=text>
@@ -31,10 +44,10 @@ Email:  <a href="mailto:nlesnev@okstate.edu">nlesnev[at]okstate[dot]edu</a>
                 working with <a href = "https://math.okstate.edu/people/erichmond/"><b>Edward Richmond</b></a>.
             </p>   
             <p>    
-                I received my Ph.D. in Mathematics in 2024 from <a href="https://math.wustl.edu/"><b>Washingon University in St Louis</b></a>,
+                I received my Ph.D. in Mathematics in 2024 from <a href="https://math.wustl.edu/"><b>Washington University in St Louis</b></a>,
                 under the advisement of <a href="https://www.math.wustl.edu/~precup/"><b>Martha Precup</b></a> 
                 and <a href="https://math.wustl.edu/people/john-shareshian"><b>John Shareshian</b></a>.
-                <!--I recieved my master's degree in Mathematics from <a href="https://math.wustl.edu/"><b>Washingon University in St Louis</b></a> in 2021.-->
+                <!--I recieved my master's degree in Mathematics from <a href="https://math.wustl.edu/"><b>Washington University in St Louis</b></a> in 2021.-->
             <br>
                 I received my undergraduate degree in Mathematics and in Computer Science from 
                 <a href="https://www.bucknell.edu"><b>Bucknell University</b></a> in 2019 where
@@ -47,40 +60,6 @@ Email:  <a href="mailto:nlesnev@okstate.edu">nlesnev[at]okstate[dot]edu</a>
                 I regularly attend the <a href = "https://www.mathdept.okstate.edu/announce/">Oklahoma State seminars</a> in Combinatorial and Commutative Algebra, and in Lie Groups.
             </p>
         </div>
-        <div class="name" id="myName">
-            <!--<h1>Nate Lesnevich 
-                    <span style="margin-right: 50px;">
-                        <a href ="index.html">Main Page</a><td> | </td>
-                        <a href ="Research-Page.html">Research</a> <td> | </td>
-                        <a href="Teaching-Page.html">Teaching</a> <td> | </td>
-                        <a href="Lesnevich_CV.pdf">CV</a>
-                        <p> </p>
-                    </span>
-            </h1> -->
-            <h1 style="display:inline">
-                <ul style="float:left">
-                    <li>Nate Lesnevich</li>
-                </ul>
-                <a href="javascript:void(0);" style="font-size:30px;margin-right: 50px;margin-top: 21px;" class="icon" onclick="myFunction()">&#9776;</a>
-                <ul style="margin-right: 50px;">
-                    <li><a href ="index.html">Main Page</a><td> | </td></li>
-                    <li><a href ="Research-Page.html">Research</a> <td> | </td></li>
-                    <li><a href="Teaching-Page.html">Teaching</a> <td> | </td></li>
-                    <li><a href="Lesnevich_CV.pdf">CV</a></li>
-                    <!--<p> </p>-->
-                </ul>
-            </h1>     
-        </div>
     </div>
-    <script>
-        function myFunction() {
-          var x = document.getElementById("myName");
-          if (x.className === "name") {
-            x.className += " responsive";
-          } else {
-            x.className = "name";
-          }
-        }
-        </script>
 </body>
 </html>
